@@ -14,7 +14,7 @@
 
 </head>
 <body>
-    <Section class="hero">
+    <section class="hero" id="home">
       <div class="main-width">
         <header>
           <div class="logo">
@@ -27,11 +27,11 @@
                 <span></span>
               </div>
                 <ul class="nav-list">
-                  <li > <a href="#">Home</a></li>
-                  <li > <a href="#">About</a></li>
-                  <li > <a href="#">Services</a></li>
-                  <li > <a href="#">Works</a></li>
-                  <li class="btn" > <a href="#">Contact me</a></li>
+                  <li > <a href="#home">Home</a></li>
+                  <li > <a href="#about">About</a></li>
+                  <li > <a href="#services">Services</a></li>
+                  <li > <a href="#works">Works</a></li>
+                  <li class="btn" > <a href="#contact">Contact me</a></li>
                 </ul>
           </nav>
         </header>
@@ -43,24 +43,95 @@
             <h1>
               I am <span class="input"></span> 
               </h1>
-              <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repellendus, dolores?</p>
+              <p class="placeholder">[Placeholder: one or two sentences introducing Erica]</p>
               <div class="social">
-                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <!-- TODO: replace #contact with Erica's Twitter address -->
+                <a href="#contact" aria-label="Twitter (address to be added)"><i class="fa-brands fa-twitter"></i></a>
               </div>
-              <BUtton type="button">More About Me</BUtton>
+              <a class="more" href="#about">More About Me</a>
             
           </div>
 
           <div>
             <div class="bottom">
-            <p> <a href="#">Need a website?  Click here!</a>
+            <p> <a href="#contact">Need a website?  Click here!</a>
             
             </p>
             </div>
           </div>
         </div>
       </div>
-    </Section>
+    </section>
+
+    <!-- Everything with class="placeholder" is waiting for real text, images or links. -->
+    <section class="section" id="about">
+      <div class="main-width">
+        <h2>About <span>Me</span></h2>
+        <p class="placeholder">[Placeholder: a short paragraph about Erica's background and experience]</p>
+        <p class="placeholder">[Placeholder: how Erica works and who Erica helps]</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="services">
+      <div class="main-width">
+        <h2>My <span>Services</span></h2>
+        <div class="cards">
+          <div class="card">
+            <i class="fa-solid fa-hashtag"></i>
+            <h3>Social Media</h3>
+            <p class="placeholder">[Placeholder: what Erica offers for social media]</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-pen-nib"></i>
+            <h3>Editing</h3>
+            <p class="placeholder">[Placeholder: what Erica offers for editing]</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-calculator"></i>
+            <h3>Bookkeeping</h3>
+            <p class="placeholder">[Placeholder: what Erica offers for bookkeeping]</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Graphic Design</h3>
+            <p class="placeholder">[Placeholder: what Erica offers for graphic design]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <div class="main-width">
+        <h2>My <span>Works</span></h2>
+        <div class="cards">
+          <div class="card work">
+            <div class="work-image placeholder">[Placeholder: image 1]</div>
+            <h3 class="placeholder">[Project 1 title]</h3>
+            <p class="placeholder">[Placeholder: what it was and what Erica did]</p>
+          </div>
+          <div class="card work">
+            <div class="work-image placeholder">[Placeholder: image 2]</div>
+            <h3 class="placeholder">[Project 2 title]</h3>
+            <p class="placeholder">[Placeholder: what it was and what Erica did]</p>
+          </div>
+          <div class="card work">
+            <div class="work-image placeholder">[Placeholder: image 3]</div>
+            <h3 class="placeholder">[Project 3 title]</h3>
+            <p class="placeholder">[Placeholder: what it was and what Erica did]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="main-width">
+        <h2>Contact <span>Me</span></h2>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-envelope"></i> <span class="placeholder">[Placeholder: email address]</span></li>
+          <li><i class="fa-brands fa-twitter"></i> <span class="placeholder">[Placeholder: Twitter address]</span></li>
+        </ul>
+      </div>
+    </section>
 
     <script type="text/javascript" src="js/script.js"> </script>
 

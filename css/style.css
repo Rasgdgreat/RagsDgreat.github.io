@@ -168,7 +168,8 @@ span {
   transition: .4s;
 }
 
-.container .hero-text button {
+.container .hero-text .more {
+  display: inline-block;
   color: #eee;
   background: #2ecc71;
   font-size: 16px;
@@ -180,7 +181,7 @@ span {
   cursor: pointer;
 }
 
-.container .hero-text button:hover{
+.container .hero-text .more:hover{
   background: transparent;
   border: 2px solid #2ecc71;
   color:#2ecc71;
@@ -271,5 +272,121 @@ text-transform: uppercase;
 
   nav .nav-list.open{
     right: 0;
+  }
+}
+
+/* Sections below the hero */
+html {
+  scroll-behavior: smooth;
+}
+
+.section {
+  background: #111;
+  color: #eee;
+  padding: 90px 0;
+}
+
+.section.alt {
+  background: #1b1b1b;
+}
+
+.section h2 {
+  font-size: 36px;
+  margin-bottom: 35px;
+}
+
+.section p {
+  max-width: 700px;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  border: 2px solid #2ecc71;
+  border-radius: 12px;
+  padding: 30px 25px;
+}
+
+.card > i {
+  color: #2ecc71;
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.work-image {
+  height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.contact-list {
+  list-style: none;
+  font-size: 17px;
+}
+
+.contact-list li {
+  margin-bottom: 18px;
+}
+
+.contact-list i {
+  color: #2ecc71;
+  width: 30px;
+}
+
+/* Marks text, images and links still to be supplied. Remove the class once filled in. */
+.placeholder {
+  color: #f1c40f;
+  font-style: italic;
+}
+
+.container .hero-text p.placeholder {
+  color: #f1c40f;
+}
+
+.work-image.placeholder {
+  border: 2px dashed #f1c40f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Reserve room for the longest typed title, so the page below does not jump
+   (and menu links land in the right place) as the text wraps and unwraps. */
+@media screen and (max-width: 1150px) {
+  .container .hero-text h1 {
+    min-height: 2.4em;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .container .hero-text h1 {
+    min-height: 3.6em;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .container .hero-text h1 {
+    font-size: 58px;
+  }
+
+  .container .hero-text p {
+    width: auto;
   }
 }
