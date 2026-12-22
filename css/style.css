@@ -141,6 +141,7 @@ span {
 
 .container .hero-text p {
   width: 440px;
+  max-width: 100%;
   color: #eee;
   font-size: 15px;
   line-height: 1.5;
@@ -256,7 +257,7 @@ text-transform: uppercase;
     text-align: center;
     font-size: 18px;
     font-weight: 400;
-    margin-left: o;
+    margin-left: 0;
     margin-bottom: 40px;
   }
 
